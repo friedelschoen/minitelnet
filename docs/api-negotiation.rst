@@ -5,4 +5,5 @@ Option Negotiation
 ==================
 
 .. doxygengroup:: negotiation
+   :members:
 
